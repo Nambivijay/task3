@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGNUP PAGE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="createform">
+        <h3>Sign UP</h3>
+        <form action="" class="signup">
+            <div>
+                <label for="fname">FirstName*</label>
+                <input type="text" name="fname" class="first" placeholder="Enter your FirstName" onchange="validateform()">
+                <div class="ferror"></div>
+            </div>
+            <div>
+                <label for="lname">LastName*</label>
+                <input type="text" name="lname" class="last" placeholder="Enter your LastName">
+                <div class="error"></div>
+            </div>
+            <div class="form">
+                <label for="phone">Phone Number*</label>
+                <input type="number" name="phone" class="phonenum" placeholder="Enter your PhoneNumber">
+                <div class="error"></div>
+            </div>
+            <div class="form">
+                <label for="email">Email Id*</label>
+                <input type="email" name="email" class="Email" placeholder="Enter your Email">
+                <div class="error"></div>
+            </div>
+            <div class="form">
+                <label for="pass">Password*</label>
+                <input type="password" name="pass" class="firstpass" placeholder="Enter your Password">
+                <div class="error"></div>
+            </div>
+            <div class="form">
+                <label for="conformpass">Conform Password*</label>
+                <input type="password" name="conformpass" class="confpass" placeholder="Enter your same Password">
+                <div class="error"></div>
+            </div>
+            <div class="form">
+                <label for="birth">DOB*</label>
+                <input type="date" name="birth" class="dob">
+                <div class="error"></div>
+            </div>
+              <label for="gen">Gender*</label>
+                <div class="gend">
+                    <label>
+                      <input type="radio" name="gen" class="m">Male
+                    </label>
+                    <label>
+                      <input type="radio" name="gen" class="m">Female
+                    </label>
+            </div>
+             <div class="form">
+                <label for="addr">Address*</label>
+                <textarea name="addr" id="address" rows="5" cols="5" placeholder="Enter your Address"></textarea>
+                <div class="error"></div>
+            </div>
+            <div class="form">
+                <label for="mes">Message :</label>
+                <textarea name="mes" id="message" rows="5" cols="5" placeholder="Enter your Message"></textarea>
+                <div class="error"></div>
+            </div>
+            <button>Sign Up</button>
+        </form>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
